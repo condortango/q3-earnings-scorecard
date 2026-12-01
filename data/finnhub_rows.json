@@ -277,11 +277,11 @@
  "AMCR|2026-11-04": {
   "date": "2026-11-04",
   "epsActual": null,
-  "epsEstimate": 0.9852,
+  "epsEstimate": 0.9891,
   "hour": "amc",
   "quarter": 1,
   "revenueActual": null,
-  "revenueEstimate": 6192472703,
+  "revenueEstimate": 6251388464,
   "symbol": "AMCR",
   "year": 2027
  },
@@ -783,7 +783,7 @@
  "BR|2026-11-03": {
   "date": "2026-11-03",
   "epsActual": 1.56,
-  "epsEstimate": 1.4098,
+  "epsEstimate": 1.4124,
   "hour": "bmo",
   "quarter": 1,
   "revenueActual": 1668700000,
@@ -1233,12 +1233,12 @@
  },
  "CPRT|2026-12-01": {
   "date": "2026-12-01",
-  "epsActual": null,
-  "epsEstimate": 0.4057,
+  "epsActual": 0.37,
+  "epsEstimate": 0.4046,
   "hour": "bmo",
   "quarter": 1,
-  "revenueActual": null,
-  "revenueEstimate": 1215628860,
+  "revenueActual": 1210944000,
+  "revenueEstimate": 1218235531,
   "symbol": "CPRT",
   "year": 2027
  },
@@ -1278,12 +1278,23 @@
  "CRM|2026-12-02": {
   "date": "2026-12-02",
   "epsActual": null,
-  "epsEstimate": 3.4717,
+  "epsEstimate": 3.4723,
   "hour": "amc",
   "quarter": 3,
   "revenueActual": null,
-  "revenueEstimate": 11570800208,
+  "revenueEstimate": 11579922195,
   "symbol": "CRM",
+  "year": 2027
+ },
+ "CRWD|2026-11-23": {
+  "date": "2026-11-23",
+  "epsActual": 0.34,
+  "epsEstimate": 0.3176,
+  "hour": "bmo",
+  "quarter": 3,
+  "revenueActual": 1583419000,
+  "revenueEstimate": 1559563659,
+  "symbol": "CRWD",
   "year": 2027
  },
  "CRWD|2026-12-01": {
@@ -1454,7 +1465,7 @@
  "DELL|2026-11-24": {
   "date": "2026-11-24",
   "epsActual": 9.45,
-  "epsEstimate": 6.745,
+  "epsEstimate": 6.7212,
   "hour": "amc",
   "quarter": 3,
   "revenueActual": 54937000000,
@@ -1534,7 +1545,7 @@
   "epsEstimate": 0.9247,
   "hour": "bmo",
   "quarter": 3,
-  "revenueActual": 5073700000,
+  "revenueActual": 5078400000,
   "revenueEstimate": 5138517025,
   "symbol": "DLTR",
   "year": 2027
@@ -2580,7 +2591,7 @@
   "hour": "amc",
   "quarter": 4,
   "revenueActual": 16004000000,
-  "revenueEstimate": 15615902395,
+  "revenueEstimate": 15578027395,
   "symbol": "HPQ",
   "year": 2026
  },
@@ -2752,7 +2763,7 @@
  "INTU|2026-11-19": {
   "date": "2026-11-19",
   "epsActual": 2.91,
-  "epsEstimate": 2.7514,
+  "epsEstimate": 2.7418,
   "hour": "amc",
   "quarter": 1,
   "revenueActual": 4354000000,
@@ -2931,7 +2942,7 @@
   "epsEstimate": 2.1671,
   "hour": "amc",
   "quarter": 4,
-  "revenueActual": 4712280000,
+  "revenueActual": 2594821000,
   "revenueEstimate": 2606261955,
   "symbol": "J",
   "year": 2026
@@ -3372,7 +3383,7 @@
   "hour": "bmo",
   "quarter": 2,
   "revenueActual": 9364000000,
-  "revenueEstimate": 9576144582,
+  "revenueEstimate": 9576098678,
   "symbol": "MDT",
   "year": 2027
  },
@@ -3588,11 +3599,11 @@
  "MSI|2026-11-04": {
   "date": "2026-11-04",
   "epsActual": 4.69,
-  "epsEstimate": 4.4611,
+  "epsEstimate": 4.4537,
   "hour": "amc",
   "quarter": 3,
   "revenueActual": 3376000000,
-  "revenueEstimate": 3295919870,
+  "revenueEstimate": 3296400963,
   "symbol": "MSI",
   "year": 2026
  },
@@ -3768,7 +3779,7 @@
   "hour": "amc",
   "quarter": 2,
   "revenueActual": null,
-  "revenueEstimate": 2147955004,
+  "revenueEstimate": 2150060835,
   "symbol": "NTAP",
   "year": 2027
  },
@@ -3878,7 +3889,7 @@
   "hour": "amc",
   "quarter": 3,
   "revenueActual": null,
-  "revenueEstimate": 833961873,
+  "revenueEstimate": 832257300,
   "symbol": "OKTA",
   "year": 2027
  },
@@ -4545,11 +4556,11 @@
  "SJM|2026-11-24": {
   "date": "2026-11-24",
   "epsActual": 3.2,
-  "epsEstimate": 2.5875,
+  "epsEstimate": 2.5895,
   "hour": "bmo",
   "quarter": 2,
   "revenueActual": 2283200000,
-  "revenueEstimate": 2293681720,
+  "revenueEstimate": 2294114575,
   "symbol": "SJM",
   "year": 2027
  },
@@ -4956,7 +4967,7 @@
   "hour": "bmo",
   "quarter": 3,
   "revenueActual": 5598600000,
-  "revenueEstimate": 4849723212,
+  "revenueEstimate": 4862983824,
   "symbol": "TRGP",
   "year": 2026
  },
@@ -5033,7 +5044,7 @@
   "hour": "amc",
   "quarter": 2,
   "revenueActual": 1601300000,
-  "revenueEstimate": 1609635531,
+  "revenueEstimate": 1613243413,
   "symbol": "TTWO",
   "year": 2027
  },
@@ -5117,7 +5128,7 @@
  "UBER|2026-11-04": {
   "date": "2026-11-04",
   "epsActual": 0.25,
-  "epsEstimate": 0.9838,
+  "epsEstimate": 0.9817,
   "hour": "bmo",
   "quarter": 3,
   "revenueActual": 14766000000,
