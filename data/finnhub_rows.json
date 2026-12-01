@@ -1154,6 +1154,17 @@
   "symbol": "COIN",
   "year": 2026
  },
+ "COO|2026-12-02": {
+  "date": "2026-12-02",
+  "epsActual": null,
+  "epsEstimate": 1.0797,
+  "hour": "amc",
+  "quarter": 4,
+  "revenueActual": null,
+  "revenueEstimate": 1078919996,
+  "symbol": "COO",
+  "year": 2026
+ },
  "COP|2026-11-05": {
   "date": "2026-11-05",
   "epsActual": 3.27,
@@ -1220,6 +1231,17 @@
   "symbol": "CPRT",
   "year": 2027
  },
+ "CPRT|2026-12-01": {
+  "date": "2026-12-01",
+  "epsActual": null,
+  "epsEstimate": 0.4057,
+  "hour": "bmo",
+  "quarter": 1,
+  "revenueActual": null,
+  "revenueEstimate": 1215628860,
+  "symbol": "CPRT",
+  "year": 2027
+ },
  "CPT|2026-11-05": {
   "date": "2026-11-05",
   "epsActual": 0.13,
@@ -1252,6 +1274,28 @@
   "revenueEstimate": 968279616,
   "symbol": "CRL",
   "year": 2026
+ },
+ "CRM|2026-12-02": {
+  "date": "2026-12-02",
+  "epsActual": null,
+  "epsEstimate": 3.4717,
+  "hour": "amc",
+  "quarter": 3,
+  "revenueActual": null,
+  "revenueEstimate": 11570800208,
+  "symbol": "CRM",
+  "year": 2027
+ },
+ "CRWD|2026-12-01": {
+  "date": "2026-12-01",
+  "epsActual": null,
+  "epsEstimate": 0.3176,
+  "hour": "",
+  "quarter": 3,
+  "revenueActual": null,
+  "revenueEstimate": 1559060616,
+  "symbol": "CRWD",
+  "year": 2027
  },
  "CSCO|2026-11-12": {
   "date": "2026-11-12",
@@ -3508,6 +3552,17 @@
   "symbol": "MRSH",
   "year": 2026
  },
+ "MRVL|2026-12-01": {
+  "date": "2026-12-01",
+  "epsActual": null,
+  "epsEstimate": 1.1133,
+  "hour": "amc",
+  "quarter": 3,
+  "revenueActual": null,
+  "revenueEstimate": 3220033175,
+  "symbol": "MRVL",
+  "year": 2027
+ },
  "MSCI|2026-10-20": {
   "date": "2026-10-20",
   "epsActual": 5.11,
@@ -3706,6 +3761,17 @@
   "symbol": "NSC",
   "year": 2026
  },
+ "NTAP|2026-12-01": {
+  "date": "2026-12-01",
+  "epsActual": null,
+  "epsEstimate": 2.6603,
+  "hour": "amc",
+  "quarter": 2,
+  "revenueActual": null,
+  "revenueEstimate": 2147955004,
+  "symbol": "NTAP",
+  "year": 2027
+ },
  "NTRS|2026-10-21": {
   "date": "2026-10-21",
   "epsActual": 3.19,
@@ -3804,6 +3870,17 @@
   "revenueEstimate": 10645967912,
   "symbol": "OKE",
   "year": 2026
+ },
+ "OKTA|2026-12-01": {
+  "date": "2026-12-01",
+  "epsActual": null,
+  "epsEstimate": 0.9528,
+  "hour": "amc",
+  "quarter": 3,
+  "revenueActual": null,
+  "revenueEstimate": 833961873,
+  "symbol": "OKTA",
+  "year": 2027
  },
  "OMC|2026-10-20": {
   "date": "2026-10-20",

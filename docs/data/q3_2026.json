@@ -9084,7 +9084,7 @@
    "cik": "1403568",
    "date": "2026-12-03",
    "eps_actual": null,
-   "eps_est": 5.64,
+   "eps_est": 5.65,
    "eps_pending": null,
    "eps_surprise_pct": null,
    "eps_yearago": 5.14,
@@ -11356,8 +11356,8 @@
   "stale_reason": null,
   "status": "ok"
  },
- "generated_at_pt": "Nov 28, 2026 12:56 AM PT",
- "generated_at_utc": "2026-11-28T08:56:49+00:00",
+ "generated_at_pt": "Nov 30, 2026 9:12 PM PT",
+ "generated_at_utc": "2026-12-01T05:12:37+00:00",
  "growth": {
   "available": true,
   "coverage": 494,
@@ -11366,7 +11366,7 @@
   "reporters_pct": 40.5,
   "value_pct": 41.1
  },
- "last_success_pt": "Nov 28, 2026 12:56 AM PT",
+ "last_success_pt": "Nov 30, 2026 9:12 PM PT",
  "reported": 481,
  "reported_since_factset": 14,
  "revenue": {
@@ -13345,6 +13345,9 @@
     82.4,
     82.4,
     82.4,
+    82.4,
+    82.4,
+    82.4,
     82.4
    ],
    "beats": [
@@ -13423,6 +13426,9 @@
     383,
     383,
     387,
+    394,
+    394,
+    394,
     394,
     394,
     394,
@@ -13606,6 +13612,9 @@
     46.7,
     46.7,
     46.7,
+    46.7,
+    46.7,
+    46.7,
     46.7
    ],
    "growth_n": 491,
@@ -13689,12 +13698,15 @@
     40.9,
     40.9,
     40.9,
+    40.9,
+    40.9,
+    40.9,
     40.9
    ],
    "growth_universe": 496,
    "kickoff_day": 33,
    "label": "Q3 2026",
-   "last": "2026-11-28",
+   "last": "2026-12-01",
    "reported": [
     2,
     2,
@@ -13772,6 +13784,9 @@
     464,
     468,
     477,
+    478,
+    478,
+    478,
     478,
     478,
     478,
@@ -13854,6 +13869,9 @@
     39.8,
     39.9,
     40.4,
+    40.3,
+    40.3,
+    40.3,
     40.3,
     40.3,
     40.3,
@@ -14057,6 +14075,9 @@
      "pp": -0.01,
      "t": "DE"
     },
+    null,
+    null,
+    null,
     null,
     null,
     null
