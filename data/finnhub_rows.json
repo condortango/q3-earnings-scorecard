@@ -1288,11 +1288,11 @@
  },
  "CRM|2026-12-02": {
   "date": "2026-12-02",
-  "epsActual": null,
+  "epsActual": 4.14,
   "epsEstimate": 3.4723,
   "hour": "amc",
   "quarter": 3,
-  "revenueActual": null,
+  "revenueActual": 11630000000,
   "revenueEstimate": 11579922195,
   "symbol": "CRM",
   "year": 2027
