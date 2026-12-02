@@ -2205,7 +2205,11 @@
    "date": "2026-12-01",
    "eps_actual": null,
    "eps_est": 0.4,
-   "eps_pending": null,
+   "eps_pending": {
+    "date": "2026-12-01",
+    "eps": 0.41,
+    "reason": "equals year-ago EPS; not confirmed by Finnhub"
+   },
    "eps_surprise_pct": null,
    "eps_yearago": 0.41,
    "eps_yearago_src": "nasdaq_last_year_eps",
@@ -6265,7 +6269,11 @@
    "date": "2026-12-01",
    "eps_actual": null,
    "eps_est": 0.79,
-   "eps_pending": null,
+   "eps_pending": {
+    "date": "2026-12-01",
+    "eps": 0.62,
+    "reason": "equals year-ago EPS; not confirmed by Finnhub"
+   },
    "eps_surprise_pct": null,
    "eps_yearago": 0.62,
    "eps_yearago_src": "nasdaq_last_year_eps",
@@ -6665,7 +6673,11 @@
    "date": "2026-12-01",
    "eps_actual": null,
    "eps_est": 2.14,
-   "eps_pending": null,
+   "eps_pending": {
+    "date": "2026-12-01",
+    "eps": 1.63,
+    "reason": "equals year-ago EPS; not confirmed by Finnhub"
+   },
    "eps_surprise_pct": null,
    "eps_yearago": 1.63,
    "eps_yearago_src": "nasdaq_last_year_eps",
@@ -6865,7 +6877,11 @@
    "date": "2026-12-01",
    "eps_actual": null,
    "eps_est": 0.43,
-   "eps_pending": null,
+   "eps_pending": {
+    "date": "2026-12-01",
+    "eps": 0.31,
+    "reason": "equals year-ago EPS; not confirmed by Finnhub"
+   },
    "eps_surprise_pct": null,
    "eps_yearago": 0.31,
    "eps_yearago_src": "nasdaq_last_year_eps",
@@ -11356,8 +11372,8 @@
   "stale_reason": null,
   "status": "ok"
  },
- "generated_at_pt": "Dec 1, 2026 9:27 AM PT",
- "generated_at_utc": "2026-12-01T17:27:03+00:00",
+ "generated_at_pt": "Dec 1, 2026 10:57 PM PT",
+ "generated_at_utc": "2026-12-02T06:57:55+00:00",
  "growth": {
   "available": true,
   "coverage": 494,
@@ -11366,7 +11382,7 @@
   "reporters_pct": 40.5,
   "value_pct": 41.1
  },
- "last_success_pt": "Dec 1, 2026 9:27 AM PT",
+ "last_success_pt": "Dec 1, 2026 10:57 PM PT",
  "reported": 481,
  "reported_since_factset": 14,
  "revenue": {
@@ -13348,6 +13364,7 @@
     82.4,
     82.4,
     82.4,
+    82.4,
     82.4
    ],
    "beats": [
@@ -13426,6 +13443,7 @@
     383,
     383,
     387,
+    394,
     394,
     394,
     394,
@@ -13615,6 +13633,7 @@
     46.7,
     46.7,
     46.7,
+    46.7,
     46.7
    ],
    "growth_n": 491,
@@ -13701,12 +13720,13 @@
     40.9,
     40.9,
     40.9,
+    40.9,
     40.9
    ],
    "growth_universe": 496,
    "kickoff_day": 33,
    "label": "Q3 2026",
-   "last": "2026-12-01",
+   "last": "2026-12-02",
    "reported": [
     2,
     2,
@@ -13784,6 +13804,7 @@
     464,
     468,
     477,
+    478,
     478,
     478,
     478,
@@ -13869,6 +13890,7 @@
     39.8,
     39.9,
     40.4,
+    40.3,
     40.3,
     40.3,
     40.3,
@@ -14075,6 +14097,7 @@
      "pp": -0.01,
      "t": "DE"
     },
+    null,
     null,
     null,
     null,

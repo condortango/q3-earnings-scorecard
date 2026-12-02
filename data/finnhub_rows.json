@@ -681,6 +681,17 @@
   "symbol": "BE",
   "year": 2026
  },
+ "BF.B|2026-12-03": {
+  "date": "2026-12-03",
+  "epsActual": null,
+  "epsEstimate": 0.4712,
+  "hour": "bmo",
+  "quarter": 2,
+  "revenueActual": null,
+  "revenueEstimate": 1061885932,
+  "symbol": "BF.B",
+  "year": 2027
+ },
  "BG|2026-10-29": {
   "date": "2026-10-29",
   "epsActual": 2.56,
@@ -1494,6 +1505,17 @@
   "revenueEstimate": 3076038971,
   "symbol": "DGX",
   "year": 2026
+ },
+ "DG|2026-12-03": {
+  "date": "2026-12-03",
+  "epsActual": null,
+  "epsEstimate": 1.4569,
+  "hour": "bmo",
+  "quarter": 3,
+  "revenueActual": null,
+  "revenueEstimate": 11472686703,
+  "symbol": "DG",
+  "year": 2027
  },
  "DHI|2026-10-29": {
   "date": "2026-10-29",
@@ -2595,6 +2617,17 @@
   "symbol": "HPQ",
   "year": 2026
  },
+ "HRL|2026-12-03": {
+  "date": "2026-12-03",
+  "epsActual": null,
+  "epsEstimate": 0.376,
+  "hour": "bmo",
+  "quarter": 4,
+  "revenueActual": null,
+  "revenueEstimate": 3159275960,
+  "symbol": "HRL",
+  "year": 2026
+ },
  "HSIC|2026-11-03": {
   "date": "2026-11-03",
   "epsActual": 1.56,
@@ -3065,6 +3098,17 @@
   "quarter": 2,
   "revenueActual": 34621000000,
   "revenueEstimate": 35617364289,
+  "symbol": "KR",
+  "year": 2027
+ },
+ "KR|2026-12-03": {
+  "date": "2026-12-03",
+  "epsActual": null,
+  "epsEstimate": 1.1953,
+  "hour": "bmo",
+  "quarter": 3,
+  "revenueActual": null,
+  "revenueEstimate": 35596188499,
   "symbol": "KR",
   "year": 2027
  },
@@ -3565,11 +3609,11 @@
  },
  "MRVL|2026-12-01": {
   "date": "2026-12-01",
-  "epsActual": null,
+  "epsActual": 1.11,
   "epsEstimate": 1.1133,
   "hour": "amc",
   "quarter": 3,
-  "revenueActual": null,
+  "revenueActual": 3155200000,
   "revenueEstimate": 3220033175,
   "symbol": "MRVL",
   "year": 2027
@@ -3774,11 +3818,11 @@
  },
  "NTAP|2026-12-01": {
   "date": "2026-12-01",
-  "epsActual": null,
+  "epsActual": 2.84,
   "epsEstimate": 2.6603,
   "hour": "amc",
   "quarter": 2,
-  "revenueActual": null,
+  "revenueActual": 2300000000,
   "revenueEstimate": 2150060835,
   "symbol": "NTAP",
   "year": 2027
@@ -3884,11 +3928,11 @@
  },
  "OKTA|2026-12-01": {
   "date": "2026-12-01",
-  "epsActual": null,
+  "epsActual": 1.04,
   "epsEstimate": 0.9528,
   "hour": "amc",
   "quarter": 3,
-  "revenueActual": null,
+  "revenueActual": 834000000,
   "revenueEstimate": 832257300,
   "symbol": "OKTA",
   "year": 2027
@@ -5158,6 +5202,17 @@
   "symbol": "UHS",
   "year": 2026
  },
+ "ULTA|2026-12-03": {
+  "date": "2026-12-03",
+  "epsActual": null,
+  "epsEstimate": 5.7928,
+  "hour": "amc",
+  "quarter": 3,
+  "revenueActual": null,
+  "revenueEstimate": 3063486829,
+  "symbol": "ULTA",
+  "year": 2027
+ },
  "UNH|2026-10-13": {
   "date": "2026-10-13",
   "epsActual": 4.69,
@@ -5212,6 +5267,17 @@
   "revenueEstimate": 8087165243,
   "symbol": "USB",
   "year": 2026
+ },
+ "VEEV|2026-12-03": {
+  "date": "2026-12-03",
+  "epsActual": null,
+  "epsEstimate": 2.3901,
+  "hour": "amc",
+  "quarter": 3,
+  "revenueActual": null,
+  "revenueEstimate": 953766259,
+  "symbol": "VEEV",
+  "year": 2027
  },
  "VICI|2026-10-28": {
   "date": "2026-10-28",

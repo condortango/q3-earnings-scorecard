@@ -34887,7 +34887,7 @@
   "rows": []
  },
  "2026-11-23": {
-  "fetched_at": "2026-12-01T17:27:07+00:00",
+  "fetched_at": "2026-12-02T06:58:00+00:00",
   "rows": [
    {
     "eps": "$0.05",
@@ -34936,7 +34936,7 @@
   ]
  },
  "2026-11-24": {
-  "fetched_at": "2026-12-01T17:27:11+00:00",
+  "fetched_at": "2026-12-02T06:58:02+00:00",
   "rows": [
    {
     "eps": "$9.16",
@@ -35040,7 +35040,7 @@
   ]
  },
  "2026-11-25": {
-  "fetched_at": "2026-12-01T17:27:13+00:00",
+  "fetched_at": "2026-12-02T06:58:05+00:00",
   "rows": [
    {
     "eps": "$3.89",
@@ -35056,68 +35056,68 @@
   ]
  },
  "2026-11-26": {
-  "fetched_at": "2026-12-01T17:27:16+00:00",
+  "fetched_at": "2026-12-02T06:58:06+00:00",
   "rows": []
  },
  "2026-11-27": {
-  "fetched_at": "2026-12-01T17:27:19+00:00",
+  "fetched_at": "2026-12-02T06:58:09+00:00",
   "rows": []
  },
  "2026-11-30": {
-  "fetched_at": "2026-12-01T17:27:22+00:00",
+  "fetched_at": "2026-12-02T06:58:10+00:00",
   "rows": []
  },
  "2026-12-01": {
-  "fetched_at": "2026-12-01T17:27:26+00:00",
+  "fetched_at": "2026-12-02T06:58:13+00:00",
   "rows": [
    {
+    "eps": "$0.62",
     "epsForecast": "$0.79",
     "fiscalQuarterEnding": "Oct/2026",
-    "lastYearEPS": "$0.62",
-    "lastYearRptDt": "12/02/2025",
     "marketCap": "$127,089,115,000",
     "name": "Marvell Technology, Inc.",
     "noOfEsts": "12",
+    "surprise": "N/A",
     "symbol": "MRVL",
     "time": "time-after-hours"
    },
    {
+    "eps": "$0.31",
     "epsForecast": "$0.43",
     "fiscalQuarterEnding": "Oct/2026",
-    "lastYearEPS": "$0.31",
-    "lastYearRptDt": "12/02/2025",
     "marketCap": "$37,796,286,000",
     "name": "Okta, Inc.",
     "noOfEsts": "10",
+    "surprise": "N/A",
     "symbol": "OKTA",
     "time": "time-after-hours"
    },
    {
+    "eps": "$1.63",
     "epsForecast": "$2.14",
     "fiscalQuarterEnding": "Oct/2026",
-    "lastYearEPS": "$1.63",
-    "lastYearRptDt": "11/25/2025",
     "marketCap": "$33,234,096,100",
     "name": "NetApp, Inc.",
     "noOfEsts": "8",
+    "surprise": "N/A",
     "symbol": "NTAP",
     "time": "time-after-hours"
    },
    {
+    "eps": "$0.41",
     "epsForecast": "$0.40",
     "fiscalQuarterEnding": "Oct/2026",
-    "lastYearEPS": "$0.41",
-    "lastYearRptDt": "11/20/2025",
     "marketCap": "$29,597,777,900",
     "name": "Copart, Inc.",
     "noOfEsts": "4",
+    "surprise": "N/A",
     "symbol": "CPRT",
     "time": "time-pre-market"
    }
   ]
  },
  "2026-12-02": {
-  "fetched_at": "2026-12-01T17:27:28+00:00",
+  "fetched_at": "2026-12-02T06:58:17+00:00",
   "rows": [
    {
     "epsForecast": "$2.41",
@@ -35133,7 +35133,7 @@
   ]
  },
  "2026-12-03": {
-  "fetched_at": "2026-12-01T17:27:29+00:00",
+  "fetched_at": "2026-12-02T06:58:18+00:00",
   "rows": [
    {
     "epsForecast": "$1.68",
@@ -35215,15 +35215,15 @@
   ]
  },
  "2026-12-04": {
-  "fetched_at": "2026-12-01T17:27:32+00:00",
+  "fetched_at": "2026-12-02T06:58:21+00:00",
   "rows": []
  },
  "2026-12-07": {
-  "fetched_at": "2026-12-01T17:27:34+00:00",
+  "fetched_at": "2026-12-02T06:58:24+00:00",
   "rows": []
  },
  "2026-12-08": {
-  "fetched_at": "2026-12-01T17:27:36+00:00",
+  "fetched_at": "2026-12-02T06:58:27+00:00",
   "rows": [
    {
     "epsForecast": "$3.09",
@@ -35272,7 +35272,7 @@
   ]
  },
  "2026-12-09": {
-  "fetched_at": "2026-12-01T17:27:38+00:00",
+  "fetched_at": "2026-12-02T06:58:30+00:00",
   "rows": [
    {
     "epsForecast": "$3.45",
@@ -35299,7 +35299,7 @@
   ]
  },
  "2026-12-10": {
-  "fetched_at": "2026-12-01T17:27:40+00:00",
+  "fetched_at": "2026-12-02T06:58:31+00:00",
   "rows": [
    {
     "epsForecast": "$4.89",
@@ -35326,11 +35326,11 @@
   ]
  },
  "2026-12-11": {
-  "fetched_at": "2026-12-01T17:27:43+00:00",
+  "fetched_at": "2026-12-02T06:58:32+00:00",
   "rows": []
  },
  "2026-12-14": {
-  "fetched_at": "2026-12-01T17:27:45+00:00",
+  "fetched_at": "2026-12-02T06:58:36+00:00",
   "rows": [
    {
     "epsForecast": "$1.56",
@@ -35346,7 +35346,7 @@
   ]
  },
  "2026-12-15": {
-  "fetched_at": "2026-12-01T17:27:48+00:00",
+  "fetched_at": "2026-12-02T06:58:38+00:00",
   "rows": [
    {
     "epsForecast": "$1.44",
