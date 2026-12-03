@@ -683,11 +683,11 @@
  },
  "BF.B|2026-12-03": {
   "date": "2026-12-03",
-  "epsActual": null,
+  "epsActual": 0.48,
   "epsEstimate": 0.4712,
   "hour": "bmo",
   "quarter": 2,
-  "revenueActual": null,
+  "revenueActual": 1015000000,
   "revenueEstimate": 1061885932,
   "symbol": "BF.B",
   "year": 2027
@@ -1508,11 +1508,11 @@
  },
  "DG|2026-12-03": {
   "date": "2026-12-03",
-  "epsActual": null,
+  "epsActual": 1.49,
   "epsEstimate": 1.4569,
   "hour": "bmo",
   "quarter": 3,
-  "revenueActual": null,
+  "revenueActual": 11132530000,
   "revenueEstimate": 11472686703,
   "symbol": "DG",
   "year": 2027
@@ -2619,11 +2619,11 @@
  },
  "HRL|2026-12-03": {
   "date": "2026-12-03",
-  "epsActual": null,
+  "epsActual": 0.33,
   "epsEstimate": 0.376,
   "hour": "bmo",
   "quarter": 4,
-  "revenueActual": null,
+  "revenueActual": 3101940000,
   "revenueEstimate": 3159275960,
   "symbol": "HRL",
   "year": 2026
@@ -3103,11 +3103,11 @@
  },
  "KR|2026-12-03": {
   "date": "2026-12-03",
-  "epsActual": null,
+  "epsActual": 1.23,
   "epsEstimate": 1.1953,
   "hour": "bmo",
   "quarter": 3,
-  "revenueActual": null,
+  "revenueActual": 34874000000,
   "revenueEstimate": 35596188499,
   "symbol": "KR",
   "year": 2027
