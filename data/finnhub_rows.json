@@ -5204,11 +5204,11 @@
  },
  "ULTA|2026-12-03": {
   "date": "2026-12-03",
-  "epsActual": null,
+  "epsActual": 5.9,
   "epsEstimate": 5.7928,
   "hour": "amc",
   "quarter": 3,
-  "revenueActual": null,
+  "revenueActual": 3081490000,
   "revenueEstimate": 3063486829,
   "symbol": "ULTA",
   "year": 2027
@@ -5270,11 +5270,11 @@
  },
  "VEEV|2026-12-03": {
   "date": "2026-12-03",
-  "epsActual": null,
+  "epsActual": 2.4,
   "epsEstimate": 2.3901,
   "hour": "amc",
   "quarter": 3,
-  "revenueActual": null,
+  "revenueActual": 953440000,
   "revenueEstimate": 953766259,
   "symbol": "VEEV",
   "year": 2027
