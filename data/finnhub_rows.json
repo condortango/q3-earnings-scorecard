@@ -76,6 +76,17 @@
   "symbol": "ADBE",
   "year": 2026
  },
+ "ADBE|2026-12-09": {
+  "date": "2026-12-09",
+  "epsActual": null,
+  "epsEstimate": 6.4551,
+  "hour": "amc",
+  "quarter": 4,
+  "revenueActual": null,
+  "revenueEstimate": 6965492239,
+  "symbol": "ADBE",
+  "year": 2026
+ },
  "ADI|2026-11-24": {
   "date": "2026-11-24",
   "epsActual": 4.06,
@@ -514,6 +525,17 @@
   "revenueActual": 796206000,
   "revenueEstimate": 953947525,
   "symbol": "ATO",
+  "year": 2026
+ },
+ "AVGO|2026-12-09": {
+  "date": "2026-12-09",
+  "epsActual": null,
+  "epsEstimate": 3.8908,
+  "hour": "amc",
+  "quarter": 4,
+  "revenueActual": null,
+  "revenueEstimate": 35587977826,
+  "symbol": "AVGO",
   "year": 2026
  },
  "AVY|2026-10-29": {
@@ -3286,6 +3308,17 @@
   "revenueActual": 8219418000,
   "revenueEstimate": 8316301087,
   "symbol": "LRCX",
+  "year": 2027
+ },
+ "LULU|2026-12-09": {
+  "date": "2026-12-09",
+  "epsActual": null,
+  "epsEstimate": 1.1296,
+  "hour": "amc",
+  "quarter": 3,
+  "revenueActual": null,
+  "revenueEstimate": 2361046836,
+  "symbol": "LULU",
   "year": 2027
  },
  "LUV|2026-10-21": {
