@@ -582,6 +582,17 @@
   "symbol": "AZO",
   "year": 2026
  },
+ "AZO|2026-12-08": {
+  "date": "2026-12-08",
+  "epsActual": null,
+  "epsEstimate": 35.58,
+  "hour": "bmo",
+  "quarter": 1,
+  "revenueActual": null,
+  "revenueEstimate": 4991924161,
+  "symbol": "AZO",
+  "year": 2027
+ },
  "A|2026-11-23": {
   "date": "2026-11-23",
   "epsActual": 1.86,
@@ -856,6 +867,17 @@
   "revenueEstimate": 6197810965,
   "symbol": "CARR",
   "year": 2026
+ },
+ "CASY|2026-12-08": {
+  "date": "2026-12-08",
+  "epsActual": null,
+  "epsEstimate": 5.9642,
+  "hour": "amc",
+  "quarter": 2,
+  "revenueActual": null,
+  "revenueEstimate": 5675425574,
+  "symbol": "CASY",
+  "year": 2027
  },
  "CAT|2026-10-29": {
   "date": "2026-10-29",
@@ -4662,6 +4684,17 @@
   "revenueEstimate": 10851857295,
   "symbol": "SNDK",
   "year": 2027
+ },
+ "SNPS|2026-12-08": {
+  "date": "2026-12-08",
+  "epsActual": null,
+  "epsEstimate": 4.2059,
+  "hour": "amc",
+  "quarter": 4,
+  "revenueActual": null,
+  "revenueEstimate": 2609825611,
+  "symbol": "SNPS",
+  "year": 2026
  },
  "SOLV|2026-11-05": {
   "date": "2026-11-05",
