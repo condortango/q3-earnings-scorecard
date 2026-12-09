@@ -1804,7 +1804,7 @@
    "cik": "936395",
    "date": "2026-12-10",
    "eps_actual": null,
-   "eps_est": 1.77,
+   "eps_est": 1.76,
    "eps_pending": null,
    "eps_surprise_pct": null,
    "eps_yearago": 0.64,
@@ -11349,8 +11349,8 @@
   "stale_reason": null,
   "status": "ok"
  },
- "generated_at_pt": "Dec 8, 2026 3:53 AM PT",
- "generated_at_utc": "2026-12-08T11:53:57+00:00",
+ "generated_at_pt": "Dec 8, 2026 5:00 PM PT",
+ "generated_at_utc": "2026-12-09T01:00:05+00:00",
  "growth": {
   "available": true,
   "coverage": 492,
@@ -11359,7 +11359,7 @@
   "reporters_pct": 40.4,
   "value_pct": 41.3
  },
- "last_success_pt": "Dec 8, 2026 3:53 AM PT",
+ "last_success_pt": "Dec 8, 2026 5:00 PM PT",
  "reported": 491,
  "reported_since_factset": 0,
  "revenue": {

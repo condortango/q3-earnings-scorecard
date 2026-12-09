@@ -606,11 +606,11 @@
  },
  "AZO|2026-12-08": {
   "date": "2026-12-08",
-  "epsActual": null,
+  "epsActual": 37.51,
   "epsEstimate": 35.58,
   "hour": "bmo",
   "quarter": 1,
-  "revenueActual": null,
+  "revenueActual": 4961540000,
   "revenueEstimate": 4991924161,
   "symbol": "AZO",
   "year": 2027
@@ -892,11 +892,11 @@
  },
  "CASY|2026-12-08": {
   "date": "2026-12-08",
-  "epsActual": null,
+  "epsActual": 5.95,
   "epsEstimate": 5.9642,
   "hour": "amc",
   "quarter": 2,
-  "revenueActual": null,
+  "revenueActual": 5879080000,
   "revenueEstimate": 5675425574,
   "symbol": "CASY",
   "year": 2027
@@ -4720,11 +4720,11 @@
  },
  "SNPS|2026-12-08": {
   "date": "2026-12-08",
-  "epsActual": null,
+  "epsActual": 4.42,
   "epsEstimate": 4.2059,
   "hour": "amc",
   "quarter": 4,
-  "revenueActual": null,
+  "revenueActual": 2612350000,
   "revenueEstimate": 2609825611,
   "symbol": "SNPS",
   "year": 2026
