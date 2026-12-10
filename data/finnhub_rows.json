@@ -78,11 +78,11 @@
  },
  "ADBE|2026-12-09": {
   "date": "2026-12-09",
-  "epsActual": null,
+  "epsActual": 6.38,
   "epsEstimate": 6.4551,
   "hour": "amc",
   "quarter": 4,
-  "revenueActual": null,
+  "revenueActual": 6866000000,
   "revenueEstimate": 6965492239,
   "symbol": "ADBE",
   "year": 2026
@@ -529,11 +529,11 @@
  },
  "AVGO|2026-12-09": {
   "date": "2026-12-09",
-  "epsActual": null,
+  "epsActual": 3.91,
   "epsEstimate": 3.8908,
   "hour": "amc",
   "quarter": 4,
-  "revenueActual": null,
+  "revenueActual": 35442000000,
   "revenueEstimate": 35587977826,
   "symbol": "AVGO",
   "year": 2026

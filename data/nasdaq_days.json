@@ -35064,11 +35064,11 @@
   "rows": []
  },
  "2026-11-30": {
-  "fetched_at": "2026-12-09T12:52:22+00:00",
+  "fetched_at": "2026-12-10T05:18:10+00:00",
   "rows": []
  },
  "2026-12-01": {
-  "fetched_at": "2026-12-09T12:52:24+00:00",
+  "fetched_at": "2026-12-10T05:18:11+00:00",
   "rows": [
    {
     "eps": "$0.85",
@@ -35117,7 +35117,7 @@
   ]
  },
  "2026-12-02": {
-  "fetched_at": "2026-12-09T12:52:28+00:00",
+  "fetched_at": "2026-12-10T05:18:15+00:00",
   "rows": [
    {
     "eps": "$3.08",
@@ -35133,13 +35133,13 @@
   ]
  },
  "2026-12-03": {
-  "fetched_at": "2026-12-09T12:52:29+00:00",
+  "fetched_at": "2026-12-10T05:18:17+00:00",
   "rows": [
    {
     "eps": "$1.79",
     "epsForecast": "$1.68",
     "fiscalQuarterEnding": "Oct/2026",
-    "marketCap": "$46,005,989,000",
+    "marketCap": "$45,776,712,000",
     "name": "Veeva Systems Inc.",
     "noOfEsts": "7",
     "surprise": "6.55",
@@ -35150,7 +35150,7 @@
     "eps": "$1.23",
     "epsForecast": "$1.16",
     "fiscalQuarterEnding": "Oct/2026",
-    "marketCap": "$41,530,196,000",
+    "marketCap": "$41,051,820,000",
     "name": "Kroger Company (The)",
     "noOfEsts": "9",
     "surprise": "6.03",
@@ -35161,7 +35161,7 @@
     "eps": "$1.49",
     "epsForecast": "$1.41",
     "fiscalQuarterEnding": "Oct/2026",
-    "marketCap": "$30,478,340,100",
+    "marketCap": "$29,855,932,400",
     "name": "Dollar General Corporation",
     "noOfEsts": "13",
     "surprise": "5.67",
@@ -35172,7 +35172,7 @@
     "eps": "$5.90",
     "epsForecast": "$5.71",
     "fiscalQuarterEnding": "Oct/2026",
-    "marketCap": "$27,490,859,000",
+    "marketCap": "$27,813,312,500",
     "name": "Ulta Beauty, Inc.",
     "noOfEsts": "12",
     "surprise": "3.33",
@@ -35183,7 +35183,7 @@
     "eps": "$0.48",
     "epsForecast": "$0.46",
     "fiscalQuarterEnding": "Oct/2026",
-    "marketCap": "$14,036,658,200",
+    "marketCap": "$13,765,927,900",
     "name": "Brown Forman Corporation",
     "noOfEsts": "4",
     "surprise": "4.35",
@@ -35194,7 +35194,7 @@
     "eps": "$1.08",
     "epsForecast": "$1.07",
     "fiscalQuarterEnding": "Oct/2026",
-    "marketCap": "$11,745,892,400",
+    "marketCap": "$11,397,908,500",
     "name": "The Cooper Companies, Inc. ",
     "noOfEsts": "7",
     "surprise": "0.93",
@@ -35205,7 +35205,7 @@
     "eps": "$0.34",
     "epsForecast": "$0.38",
     "fiscalQuarterEnding": "Oct/2026",
-    "marketCap": "$10,919,541,800",
+    "marketCap": "$10,677,374,000",
     "name": "Hormel Foods Corporation",
     "noOfEsts": "5",
     "surprise": "-10.53",
@@ -35215,21 +35215,21 @@
   ]
  },
  "2026-12-04": {
-  "fetched_at": "2026-12-09T12:52:32+00:00",
+  "fetched_at": "2026-12-10T05:18:20+00:00",
   "rows": []
  },
  "2026-12-07": {
-  "fetched_at": "2026-12-09T12:52:33+00:00",
+  "fetched_at": "2026-12-10T05:18:24+00:00",
   "rows": []
  },
  "2026-12-08": {
-  "fetched_at": "2026-12-09T12:52:36+00:00",
+  "fetched_at": "2026-12-10T05:18:25+00:00",
   "rows": [
    {
     "eps": "$3.38",
     "epsForecast": "$3.09",
     "fiscalQuarterEnding": "Oct/2026",
-    "marketCap": "$76,635,496,000",
+    "marketCap": "$80,450,978,000",
     "name": "Synopsys, Inc.",
     "noOfEsts": "6",
     "surprise": "9.39",
@@ -35240,7 +35240,7 @@
     "eps": "$37.51",
     "epsForecast": "$36.06",
     "fiscalQuarterEnding": "Nov/2026",
-    "marketCap": "$52,098,347,000",
+    "marketCap": "$48,588,009,000",
     "name": "AutoZone, Inc.",
     "noOfEsts": "10",
     "surprise": "4.02",
@@ -35251,7 +35251,7 @@
     "eps": "$5.95",
     "epsForecast": "$5.78",
     "fiscalQuarterEnding": "Oct/2026",
-    "marketCap": "$26,557,728,800",
+    "marketCap": "$26,629,799,900",
     "name": "Caseys General Stores, Inc.",
     "noOfEsts": "8",
     "surprise": "2.94",
@@ -35262,7 +35262,7 @@
     "eps": "$1.18",
     "epsForecast": "$0.99",
     "fiscalQuarterEnding": "Oct/2026",
-    "marketCap": "$10,231,009,300",
+    "marketCap": "$10,149,701,600",
     "name": "lululemon athletica inc.",
     "noOfEsts": "10",
     "surprise": "19.19",
@@ -35272,14 +35272,14 @@
   ]
  },
  "2026-12-09": {
-  "fetched_at": "2026-12-09T12:52:38+00:00",
+  "fetched_at": "2026-12-10T05:18:28+00:00",
   "rows": [
    {
     "epsForecast": "$3.45",
     "fiscalQuarterEnding": "Oct/2026",
     "lastYearEPS": "$1.61",
     "lastYearRptDt": "12/11/2025",
-    "marketCap": "$1,480,875,440,000",
+    "marketCap": "$1,489,563,420,000",
     "name": "Broadcom Inc.",
     "noOfEsts": "11",
     "symbol": "AVGO",
@@ -35290,7 +35290,7 @@
     "fiscalQuarterEnding": "Nov/2026",
     "lastYearEPS": "$4.55",
     "lastYearRptDt": "12/10/2025",
-    "marketCap": "$83,642,974,000",
+    "marketCap": "$85,849,735,000",
     "name": "Adobe Inc.",
     "noOfEsts": "12",
     "symbol": "ADBE",
@@ -35299,14 +35299,14 @@
   ]
  },
  "2026-12-10": {
-  "fetched_at": "2026-12-09T12:52:39+00:00",
+  "fetched_at": "2026-12-10T05:18:31+00:00",
   "rows": [
    {
     "epsForecast": "$4.90",
     "fiscalQuarterEnding": "Nov/2026",
     "lastYearEPS": "$4.34",
     "lastYearRptDt": "12/11/2025",
-    "marketCap": "$485,993,251,000",
+    "marketCap": "$481,176,420,000",
     "name": "Costco Wholesale Corporation",
     "noOfEsts": "11",
     "symbol": "COST",
@@ -35317,7 +35317,7 @@
     "fiscalQuarterEnding": "Oct/2026",
     "lastYearEPS": "$0.64",
     "lastYearRptDt": "12/11/2025",
-    "marketCap": "$38,343,606,000",
+    "marketCap": "$37,400,580,000",
     "name": "Ciena Corporation",
     "noOfEsts": "8",
     "symbol": "CIEN",
@@ -35326,18 +35326,18 @@
   ]
  },
  "2026-12-11": {
-  "fetched_at": "2026-12-09T12:52:42+00:00",
+  "fetched_at": "2026-12-10T05:18:33+00:00",
   "rows": []
  },
  "2026-12-14": {
-  "fetched_at": "2026-12-09T12:52:46+00:00",
+  "fetched_at": "2026-12-10T05:18:37+00:00",
   "rows": [
    {
     "epsForecast": "$1.56",
     "fiscalQuarterEnding": "Nov/2026",
     "lastYearEPS": "$1.95",
     "lastYearRptDt": "12/10/2025",
-    "marketCap": "$286,650,171,000",
+    "marketCap": "$293,846,680,000",
     "name": "Oracle Corporation",
     "noOfEsts": "10",
     "symbol": "ORCL",
@@ -35346,14 +35346,14 @@
   ]
  },
  "2026-12-15": {
-  "fetched_at": "2026-12-09T12:52:49+00:00",
+  "fetched_at": "2026-12-10T05:18:39+00:00",
   "rows": [
    {
     "epsForecast": "$3.46",
     "fiscalQuarterEnding": "Oct/2026",
     "lastYearEPS": "$3.03",
     "lastYearRptDt": "12/10/2025",
-    "marketCap": "$18,269,392,900",
+    "marketCap": "$18,493,859,800",
     "name": "Nordson Corporation",
     "noOfEsts": "4",
     "symbol": "NDSN",
