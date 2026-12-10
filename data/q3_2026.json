@@ -863,22 +863,22 @@
   {
    "cik": "1730168",
    "date": "2026-12-09",
-   "eps_actual": null,
+   "eps_actual": 3.6,
    "eps_est": 3.45,
    "eps_pending": null,
-   "eps_surprise_pct": null,
+   "eps_surprise_pct": 4.35,
    "eps_yearago": 1.61,
    "eps_yearago_src": "nasdaq_last_year_eps",
    "fiscal_quarter": "Oct/2026",
    "n_ests": 11,
    "name": "Broadcom",
-   "rev_actual": null,
-   "rev_est": null,
-   "rev_surprise_pct": null,
+   "rev_actual": 35442000000.0,
+   "rev_est": 35587977826.0,
+   "rev_surprise_pct": -0.41,
    "sector": "Information Technology",
    "shares": 4773629865,
    "ticker": "AVGO",
-   "time": "after-hours"
+   "time": "not-supplied"
   },
   {
    "cik": "8818",
@@ -10013,18 +10013,18 @@
   "window_start": "2026-09-01"
  },
  "eps": {
-  "above": 407,
-  "above_pct": 82.7,
+  "above": 408,
+  "above_pct": 82.8,
   "agg_method": "sum of per-share EPS (shares missing)",
   "agg_surprise_pct": 7.02,
-  "beat": 388,
+  "beat": 389,
   "beat_pct": 78.9,
-  "median_surprise_pct": 5.15,
+  "median_surprise_pct": 5.11,
   "meet": 45,
   "meet_pct": 9.1,
   "miss": 59,
   "miss_pct": 12.0,
-  "n": 492
+  "n": 493
  },
  "factset": {
   "benchmarks": {
@@ -11349,36 +11349,36 @@
   "stale_reason": null,
   "status": "ok"
  },
- "generated_at_pt": "Dec 9, 2026 9:18 PM PT",
- "generated_at_utc": "2026-12-10T05:18:06+00:00",
+ "generated_at_pt": "Dec 10, 2026 7:26 AM PT",
+ "generated_at_utc": "2026-12-10T15:26:00+00:00",
  "growth": {
   "available": true,
   "coverage": 492,
   "min_coverage": 350,
-  "reporters_n": 489,
-  "reporters_pct": 40.3,
-  "value_pct": 41.3
+  "reporters_n": 490,
+  "reporters_pct": 41.4,
+  "value_pct": 41.4
  },
- "last_success_pt": "Dec 9, 2026 9:18 PM PT",
- "reported": 494,
- "reported_since_factset": 3,
+ "last_success_pt": "Dec 10, 2026 7:26 AM PT",
+ "reported": 495,
+ "reported_since_factset": 4,
  "revenue": {
   "above": 226,
-  "above_pct": 46.1,
+  "above_pct": 46.0,
   "agg_method": "sum of values",
-  "agg_surprise_pct": 0.65,
+  "agg_surprise_pct": 0.64,
   "available": true,
   "beat": 152,
   "beat_pct": 31.0,
   "median_surprise_pct": -0.25,
-  "meet": 152,
-  "meet_pct": 31.0,
+  "meet": 153,
+  "meet_pct": 31.2,
   "miss": 186,
-  "miss_pct": 38.0,
-  "n": 490,
+  "miss_pct": 37.9,
+  "n": 491,
   "status": "ok"
  },
- "scheduled": 3,
+ "scheduled": 2,
  "season": "Q3 2026",
  "season_curves": [
   {
@@ -13349,8 +13349,8 @@
     82.6,
     82.6,
     82.7,
-    82.7,
-    82.7
+    82.8,
+    82.8
    ],
    "beats": [
     1,
@@ -13443,8 +13443,8 @@
     404,
     404,
     407,
-    407,
-    407
+    408,
+    408
    ],
    "day0": "2026-09-10",
    "expected_growth_ex_pct": 36.8,
@@ -13634,8 +13634,8 @@
     46.8,
     46.8,
     46.8,
-    46.8,
-    46.8
+    47.0,
+    47.0
    ],
    "growth_n": 490,
    "growth_pct": [
@@ -13729,8 +13729,8 @@
     41.0,
     41.0,
     41.0,
-    41.0,
-    41.0
+    41.1,
+    41.1
    ],
    "growth_universe": 495,
    "kickoff_day": 33,
@@ -13827,8 +13827,8 @@
     489,
     489,
     492,
-    492,
-    492
+    493,
+    493
    ],
    "reporters_growth_pct": [
     27.9,
@@ -13921,8 +13921,8 @@
     40.1,
     40.1,
     40.1,
-    40.1,
-    40.1
+    41.1,
+    41.1
    ],
    "top": [
     {
@@ -14147,7 +14147,10 @@
      "pp": 0.01,
      "t": "SNPS"
     },
-    null,
+    {
+     "pp": 0.12,
+     "t": "AVGO"
+    },
     null
    ]
   }
@@ -14253,16 +14256,16 @@
   },
   {
    "companies": 76,
-   "eps_above_pct": 79.7,
-   "eps_agg_surprise_pct": 6.99,
-   "eps_beat_pct": 79.7,
-   "eps_miss_pct": 13.5,
-   "eps_n": 74,
-   "reported": 74,
-   "rev_above_pct": 58.1,
-   "rev_agg_surprise_pct": 2.07,
-   "rev_beat_pct": 41.9,
-   "rev_n": 74,
+   "eps_above_pct": 80.0,
+   "eps_agg_surprise_pct": 6.85,
+   "eps_beat_pct": 80.0,
+   "eps_miss_pct": 13.3,
+   "eps_n": 75,
+   "reported": 75,
+   "rev_above_pct": 57.3,
+   "rev_agg_surprise_pct": 1.96,
+   "rev_beat_pct": 41.3,
+   "rev_n": 75,
    "sector": "Information Technology"
   },
   {

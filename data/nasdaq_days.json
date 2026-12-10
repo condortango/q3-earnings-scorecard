@@ -35064,17 +35064,17 @@
   "rows": []
  },
  "2026-11-30": {
-  "fetched_at": "2026-12-10T05:18:10+00:00",
+  "fetched_at": "2026-12-10T15:26:07+00:00",
   "rows": []
  },
  "2026-12-01": {
-  "fetched_at": "2026-12-10T05:18:11+00:00",
+  "fetched_at": "2026-12-10T15:26:09+00:00",
   "rows": [
    {
     "eps": "$0.85",
     "epsForecast": "$0.79",
     "fiscalQuarterEnding": "Oct/2026",
-    "marketCap": "$128,909,836,000",
+    "marketCap": "$135,136,223,000",
     "name": "Marvell Technology, Inc.",
     "noOfEsts": "12",
     "surprise": "7.59",
@@ -35085,7 +35085,7 @@
     "eps": "$0.70",
     "epsForecast": "$0.43",
     "fiscalQuarterEnding": "Oct/2026",
-    "marketCap": "$39,099,367,000",
+    "marketCap": "$36,490,646,000",
     "name": "Okta, Inc.",
     "noOfEsts": "10",
     "surprise": "62.79",
@@ -35096,7 +35096,7 @@
     "eps": "$2.35",
     "epsForecast": "$2.14",
     "fiscalQuarterEnding": "Oct/2026",
-    "marketCap": "$34,451,505,000",
+    "marketCap": "$35,340,792,000",
     "name": "NetApp, Inc.",
     "noOfEsts": "8",
     "surprise": "9.81",
@@ -35107,7 +35107,7 @@
     "eps": "$0.37",
     "epsForecast": "$0.40",
     "fiscalQuarterEnding": "Oct/2026",
-    "marketCap": "$27,494,899,700",
+    "marketCap": "$28,328,640,500",
     "name": "Copart, Inc.",
     "noOfEsts": "4",
     "surprise": "-7.5",
@@ -35117,13 +35117,13 @@
   ]
  },
  "2026-12-02": {
-  "fetched_at": "2026-12-10T05:18:15+00:00",
+  "fetched_at": "2026-12-10T15:26:12+00:00",
   "rows": [
    {
     "eps": "$3.08",
     "epsForecast": "$2.41",
     "fiscalQuarterEnding": "Oct/2026",
-    "marketCap": "$145,970,479,000",
+    "marketCap": "$139,116,921,000",
     "name": "Salesforce, Inc.",
     "noOfEsts": "13",
     "surprise": "27.8",
@@ -35133,13 +35133,13 @@
   ]
  },
  "2026-12-03": {
-  "fetched_at": "2026-12-10T05:18:17+00:00",
+  "fetched_at": "2026-12-10T15:26:14+00:00",
   "rows": [
    {
     "eps": "$1.79",
     "epsForecast": "$1.68",
     "fiscalQuarterEnding": "Oct/2026",
-    "marketCap": "$45,776,712,000",
+    "marketCap": "$45,236,273,000",
     "name": "Veeva Systems Inc.",
     "noOfEsts": "7",
     "surprise": "6.55",
@@ -35150,7 +35150,7 @@
     "eps": "$1.23",
     "epsForecast": "$1.16",
     "fiscalQuarterEnding": "Oct/2026",
-    "marketCap": "$41,051,820,000",
+    "marketCap": "$40,230,904,000",
     "name": "Kroger Company (The)",
     "noOfEsts": "9",
     "surprise": "6.03",
@@ -35161,7 +35161,7 @@
     "eps": "$1.49",
     "epsForecast": "$1.41",
     "fiscalQuarterEnding": "Oct/2026",
-    "marketCap": "$29,855,932,400",
+    "marketCap": "$29,410,418,700",
     "name": "Dollar General Corporation",
     "noOfEsts": "13",
     "surprise": "5.67",
@@ -35172,7 +35172,7 @@
     "eps": "$5.90",
     "epsForecast": "$5.71",
     "fiscalQuarterEnding": "Oct/2026",
-    "marketCap": "$27,813,312,500",
+    "marketCap": "$27,625,216,000",
     "name": "Ulta Beauty, Inc.",
     "noOfEsts": "12",
     "surprise": "3.33",
@@ -35183,7 +35183,7 @@
     "eps": "$0.48",
     "epsForecast": "$0.46",
     "fiscalQuarterEnding": "Oct/2026",
-    "marketCap": "$13,765,927,900",
+    "marketCap": "$13,619,091,500",
     "name": "Brown Forman Corporation",
     "noOfEsts": "4",
     "surprise": "4.35",
@@ -35194,7 +35194,7 @@
     "eps": "$1.08",
     "epsForecast": "$1.07",
     "fiscalQuarterEnding": "Oct/2026",
-    "marketCap": "$11,397,908,500",
+    "marketCap": "$11,624,193,000",
     "name": "The Cooper Companies, Inc. ",
     "noOfEsts": "7",
     "surprise": "0.93",
@@ -35205,7 +35205,7 @@
     "eps": "$0.34",
     "epsForecast": "$0.38",
     "fiscalQuarterEnding": "Oct/2026",
-    "marketCap": "$10,677,374,000",
+    "marketCap": "$10,682,878,000",
     "name": "Hormel Foods Corporation",
     "noOfEsts": "5",
     "surprise": "-10.53",
@@ -35215,21 +35215,21 @@
   ]
  },
  "2026-12-04": {
-  "fetched_at": "2026-12-10T05:18:20+00:00",
+  "fetched_at": "2026-12-10T15:26:17+00:00",
   "rows": []
  },
  "2026-12-07": {
-  "fetched_at": "2026-12-10T05:18:24+00:00",
+  "fetched_at": "2026-12-10T15:26:21+00:00",
   "rows": []
  },
  "2026-12-08": {
-  "fetched_at": "2026-12-10T05:18:25+00:00",
+  "fetched_at": "2026-12-10T15:26:22+00:00",
   "rows": [
    {
     "eps": "$3.38",
     "epsForecast": "$3.09",
     "fiscalQuarterEnding": "Oct/2026",
-    "marketCap": "$80,450,978,000",
+    "marketCap": "$87,641,186,000",
     "name": "Synopsys, Inc.",
     "noOfEsts": "6",
     "surprise": "9.39",
@@ -35240,7 +35240,7 @@
     "eps": "$37.51",
     "epsForecast": "$36.06",
     "fiscalQuarterEnding": "Nov/2026",
-    "marketCap": "$48,588,009,000",
+    "marketCap": "$49,578,619,000",
     "name": "AutoZone, Inc.",
     "noOfEsts": "10",
     "surprise": "4.02",
@@ -35251,7 +35251,7 @@
     "eps": "$5.95",
     "epsForecast": "$5.78",
     "fiscalQuarterEnding": "Oct/2026",
-    "marketCap": "$26,629,799,900",
+    "marketCap": "$27,220,799,500",
     "name": "Caseys General Stores, Inc.",
     "noOfEsts": "8",
     "surprise": "2.94",
@@ -35262,7 +35262,7 @@
     "eps": "$1.18",
     "epsForecast": "$0.99",
     "fiscalQuarterEnding": "Oct/2026",
-    "marketCap": "$10,149,701,600",
+    "marketCap": "$10,243,152,900",
     "name": "lululemon athletica inc.",
     "noOfEsts": "10",
     "surprise": "19.19",
@@ -35272,41 +35272,41 @@
   ]
  },
  "2026-12-09": {
-  "fetched_at": "2026-12-10T05:18:28+00:00",
+  "fetched_at": "2026-12-10T15:26:25+00:00",
   "rows": [
    {
+    "eps": "$3.60",
     "epsForecast": "$3.45",
     "fiscalQuarterEnding": "Oct/2026",
-    "lastYearEPS": "$1.61",
-    "lastYearRptDt": "12/11/2025",
     "marketCap": "$1,489,563,420,000",
     "name": "Broadcom Inc.",
     "noOfEsts": "11",
+    "surprise": "4.35",
     "symbol": "AVGO",
-    "time": "time-after-hours"
+    "time": "time-not-supplied"
    },
    {
+    "eps": "$5.14",
     "epsForecast": "$5.11",
     "fiscalQuarterEnding": "Nov/2026",
-    "lastYearEPS": "$4.55",
-    "lastYearRptDt": "12/10/2025",
     "marketCap": "$85,849,735,000",
     "name": "Adobe Inc.",
     "noOfEsts": "12",
+    "surprise": "0.59",
     "symbol": "ADBE",
-    "time": "time-after-hours"
+    "time": "time-not-supplied"
    }
   ]
  },
  "2026-12-10": {
-  "fetched_at": "2026-12-10T05:18:31+00:00",
+  "fetched_at": "2026-12-10T15:26:26+00:00",
   "rows": [
    {
-    "epsForecast": "$4.90",
+    "epsForecast": "$4.92",
     "fiscalQuarterEnding": "Nov/2026",
     "lastYearEPS": "$4.34",
     "lastYearRptDt": "12/11/2025",
-    "marketCap": "$481,176,420,000",
+    "marketCap": "$479,133,598,000",
     "name": "Costco Wholesale Corporation",
     "noOfEsts": "11",
     "symbol": "COST",
@@ -35317,7 +35317,7 @@
     "fiscalQuarterEnding": "Oct/2026",
     "lastYearEPS": "$0.64",
     "lastYearRptDt": "12/11/2025",
-    "marketCap": "$37,400,580,000",
+    "marketCap": "$37,472,903,000",
     "name": "Ciena Corporation",
     "noOfEsts": "8",
     "symbol": "CIEN",
@@ -35326,11 +35326,11 @@
   ]
  },
  "2026-12-11": {
-  "fetched_at": "2026-12-10T05:18:33+00:00",
+  "fetched_at": "2026-12-10T15:26:28+00:00",
   "rows": []
  },
  "2026-12-14": {
-  "fetched_at": "2026-12-10T05:18:37+00:00",
+  "fetched_at": "2026-12-10T15:26:31+00:00",
   "rows": [
    {
     "epsForecast": "$1.56",
@@ -35346,7 +35346,7 @@
   ]
  },
  "2026-12-15": {
-  "fetched_at": "2026-12-10T05:18:39+00:00",
+  "fetched_at": "2026-12-10T15:26:34+00:00",
   "rows": [
    {
     "epsForecast": "$3.46",

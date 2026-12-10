@@ -1057,11 +1057,11 @@
  },
  "CIEN|2026-12-10": {
   "date": "2026-12-10",
-  "epsActual": null,
+  "epsActual": 1.89,
   "epsEstimate": 2.1299,
   "hour": "bmo",
   "quarter": 4,
-  "revenueActual": null,
+  "revenueActual": 1797580000,
   "revenueEstimate": 1794467956,
   "symbol": "CIEN",
   "year": 2026
