@@ -35068,7 +35068,7 @@
   "rows": []
  },
  "2026-12-01": {
-  "fetched_at": "2026-12-10T15:26:09+00:00",
+  "fetched_at": "2026-12-11T07:20:43+00:00",
   "rows": [
    {
     "eps": "$0.85",
@@ -35117,7 +35117,7 @@
   ]
  },
  "2026-12-02": {
-  "fetched_at": "2026-12-10T15:26:12+00:00",
+  "fetched_at": "2026-12-11T07:20:45+00:00",
   "rows": [
    {
     "eps": "$3.08",
@@ -35133,7 +35133,7 @@
   ]
  },
  "2026-12-03": {
-  "fetched_at": "2026-12-10T15:26:14+00:00",
+  "fetched_at": "2026-12-11T07:20:48+00:00",
   "rows": [
    {
     "eps": "$1.79",
@@ -35215,15 +35215,15 @@
   ]
  },
  "2026-12-04": {
-  "fetched_at": "2026-12-10T15:26:17+00:00",
+  "fetched_at": "2026-12-11T07:20:49+00:00",
   "rows": []
  },
  "2026-12-07": {
-  "fetched_at": "2026-12-10T15:26:21+00:00",
+  "fetched_at": "2026-12-11T07:20:52+00:00",
   "rows": []
  },
  "2026-12-08": {
-  "fetched_at": "2026-12-10T15:26:22+00:00",
+  "fetched_at": "2026-12-11T07:20:55+00:00",
   "rows": [
    {
     "eps": "$3.38",
@@ -35272,13 +35272,13 @@
   ]
  },
  "2026-12-09": {
-  "fetched_at": "2026-12-10T15:26:25+00:00",
+  "fetched_at": "2026-12-11T07:20:58+00:00",
   "rows": [
    {
     "eps": "$3.60",
     "epsForecast": "$3.45",
     "fiscalQuarterEnding": "Oct/2026",
-    "marketCap": "$1,489,563,420,000",
+    "marketCap": "$1,510,233,340,000",
     "name": "Broadcom Inc.",
     "noOfEsts": "11",
     "surprise": "4.35",
@@ -35289,7 +35289,7 @@
     "eps": "$5.14",
     "epsForecast": "$5.11",
     "fiscalQuarterEnding": "Nov/2026",
-    "marketCap": "$85,849,735,000",
+    "marketCap": "$80,992,518,000",
     "name": "Adobe Inc.",
     "noOfEsts": "12",
     "surprise": "0.59",
@@ -35299,45 +35299,45 @@
   ]
  },
  "2026-12-10": {
-  "fetched_at": "2026-12-10T15:26:26+00:00",
+  "fetched_at": "2026-12-11T07:20:59+00:00",
   "rows": [
    {
+    "eps": "$4.34",
     "epsForecast": "$4.92",
     "fiscalQuarterEnding": "Nov/2026",
-    "lastYearEPS": "$4.34",
-    "lastYearRptDt": "12/11/2025",
     "marketCap": "$479,133,598,000",
     "name": "Costco Wholesale Corporation",
     "noOfEsts": "11",
+    "surprise": "N/A",
     "symbol": "COST",
     "time": "time-after-hours"
    },
    {
+    "eps": "$0.64",
     "epsForecast": "$1.76",
     "fiscalQuarterEnding": "Oct/2026",
-    "lastYearEPS": "$0.64",
-    "lastYearRptDt": "12/11/2025",
     "marketCap": "$37,472,903,000",
     "name": "Ciena Corporation",
     "noOfEsts": "8",
+    "surprise": "N/A",
     "symbol": "CIEN",
     "time": "time-pre-market"
    }
   ]
  },
  "2026-12-11": {
-  "fetched_at": "2026-12-10T15:26:28+00:00",
+  "fetched_at": "2026-12-11T07:21:03+00:00",
   "rows": []
  },
  "2026-12-14": {
-  "fetched_at": "2026-12-10T15:26:31+00:00",
+  "fetched_at": "2026-12-11T07:21:04+00:00",
   "rows": [
    {
     "epsForecast": "$1.56",
     "fiscalQuarterEnding": "Nov/2026",
     "lastYearEPS": "$1.95",
     "lastYearRptDt": "12/10/2025",
-    "marketCap": "$293,846,680,000",
+    "marketCap": "$300,408,177,000",
     "name": "Oracle Corporation",
     "noOfEsts": "10",
     "symbol": "ORCL",
@@ -35346,14 +35346,14 @@
   ]
  },
  "2026-12-15": {
-  "fetched_at": "2026-12-10T15:26:34+00:00",
+  "fetched_at": "2026-12-11T07:21:07+00:00",
   "rows": [
    {
     "epsForecast": "$3.46",
     "fiscalQuarterEnding": "Oct/2026",
     "lastYearEPS": "$3.03",
     "lastYearRptDt": "12/10/2025",
-    "marketCap": "$18,493,859,800",
+    "marketCap": "$18,462,668,800",
     "name": "Nordson Corporation",
     "noOfEsts": "4",
     "symbol": "NDSN",

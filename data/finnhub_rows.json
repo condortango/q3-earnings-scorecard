@@ -1266,11 +1266,11 @@
  },
  "COST|2026-12-10": {
   "date": "2026-12-10",
-  "epsActual": null,
+  "epsActual": 4.93,
   "epsEstimate": 5.0201,
   "hour": "amc",
   "quarter": 1,
-  "revenueActual": null,
+  "revenueActual": 75767000000,
   "revenueEstimate": 75976096176,
   "symbol": "COST",
   "year": 2027

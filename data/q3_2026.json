@@ -1805,7 +1805,11 @@
    "date": "2026-12-10",
    "eps_actual": null,
    "eps_est": 1.76,
-   "eps_pending": null,
+   "eps_pending": {
+    "date": "2026-12-10",
+    "eps": 0.64,
+    "reason": "equals year-ago EPS; not confirmed by Finnhub"
+   },
    "eps_surprise_pct": null,
    "eps_yearago": 0.64,
    "eps_yearago_src": "nasdaq_last_year_eps",
@@ -11349,8 +11353,8 @@
   "stale_reason": null,
   "status": "ok"
  },
- "generated_at_pt": "Dec 10, 2026 7:26 AM PT",
- "generated_at_utc": "2026-12-10T15:26:00+00:00",
+ "generated_at_pt": "Dec 10, 2026 11:20 PM PT",
+ "generated_at_utc": "2026-12-11T07:20:39+00:00",
  "growth": {
   "available": true,
   "coverage": 492,
@@ -11359,7 +11363,7 @@
   "reporters_pct": 41.4,
   "value_pct": 41.4
  },
- "last_success_pt": "Dec 10, 2026 7:26 AM PT",
+ "last_success_pt": "Dec 10, 2026 11:20 PM PT",
  "reported": 495,
  "reported_since_factset": 4,
  "revenue": {
@@ -13350,6 +13354,7 @@
     82.6,
     82.7,
     82.8,
+    82.8,
     82.8
    ],
    "beats": [
@@ -13443,6 +13448,7 @@
     404,
     404,
     407,
+    408,
     408,
     408
    ],
@@ -13635,6 +13641,7 @@
     46.8,
     46.8,
     47.0,
+    47.0,
     47.0
    ],
    "growth_n": 490,
@@ -13730,12 +13737,13 @@
     41.0,
     41.0,
     41.1,
+    41.1,
     41.1
    ],
    "growth_universe": 495,
    "kickoff_day": 33,
    "label": "Q3 2026",
-   "last": "2026-12-10",
+   "last": "2026-12-11",
    "reported": [
     2,
     2,
@@ -13827,6 +13835,7 @@
     489,
     489,
     492,
+    493,
     493,
     493
    ],
@@ -13921,6 +13930,7 @@
     40.1,
     40.1,
     40.1,
+    41.1,
     41.1,
     41.1
    ],
@@ -14151,6 +14161,7 @@
      "pp": 0.12,
      "t": "AVGO"
     },
+    null,
     null
    ]
   }
