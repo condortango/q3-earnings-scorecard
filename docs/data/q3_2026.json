@@ -10484,13 +10484,39 @@
     "rev_surprise_pct": null,
     "season": "Q3 2026",
     "url": "https://go.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_120426.pdf"
+   },
+   {
+    "avg": {},
+    "derived_from_counts": false,
+    "eps_beat_n": null,
+    "eps_beat_pct": null,
+    "eps_below_pct": null,
+    "eps_equal_pct": null,
+    "eps_growth_kind": null,
+    "eps_growth_pct": null,
+    "eps_growth_qend_date": "2026-09-30",
+    "eps_growth_qend_pct": 27.6,
+    "eps_surprise_pct": null,
+    "fetched_at_utc": "2026-12-11T22:29:46+00:00",
+    "file_date": "2026-12-11",
+    "in_season": false,
+    "report_date": "2026-12-11",
+    "reported_n": null,
+    "reported_pct": null,
+    "rev_beat_n": null,
+    "rev_beat_pct": null,
+    "rev_growth_kind": "estimated",
+    "rev_growth_pct": 14.6,
+    "rev_surprise_pct": null,
+    "season": "Q3 2026",
+    "url": "https://go.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_121126.pdf"
    }
   ],
   "latest": {
    "avg": {},
    "derived_from_counts": false,
    "eps_beat_n": null,
-   "eps_beat_pct": 85.0,
+   "eps_beat_pct": null,
    "eps_below_pct": null,
    "eps_equal_pct": null,
    "eps_growth_kind": null,
@@ -10498,19 +10524,19 @@
    "eps_growth_qend_date": "2026-09-30",
    "eps_growth_qend_pct": 27.6,
    "eps_surprise_pct": null,
-   "fetched_at_utc": "2026-12-04T22:12:45+00:00",
-   "file_date": "2026-12-04",
-   "in_season": true,
-   "report_date": "2026-12-04",
+   "fetched_at_utc": "2026-12-11T22:29:46+00:00",
+   "file_date": "2026-12-11",
+   "in_season": false,
+   "report_date": "2026-12-11",
    "reported_n": null,
-   "reported_pct": 99.0,
+   "reported_pct": null,
    "rev_beat_n": null,
-   "rev_beat_pct": 75.0,
+   "rev_beat_pct": null,
    "rev_growth_kind": "estimated",
-   "rev_growth_pct": 14.5,
+   "rev_growth_pct": 14.6,
    "rev_surprise_pct": null,
    "season": "Q3 2026",
-   "url": "https://go.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_120426.pdf"
+   "url": "https://go.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_121126.pdf"
   },
   "seasons": {
    "Q1 2026": [
@@ -11349,8 +11375,8 @@
   "stale_reason": null,
   "status": "ok"
  },
- "generated_at_pt": "Dec 11, 2026 8:28 AM PT",
- "generated_at_utc": "2026-12-11T16:28:24+00:00",
+ "generated_at_pt": "Dec 11, 2026 2:29 PM PT",
+ "generated_at_utc": "2026-12-11T22:29:44+00:00",
  "growth": {
   "available": true,
   "coverage": 492,
@@ -11359,9 +11385,9 @@
   "reporters_pct": 41.4,
   "value_pct": 41.4
  },
- "last_success_pt": "Dec 11, 2026 8:28 AM PT",
+ "last_success_pt": "Dec 11, 2026 2:29 PM PT",
  "reported": 496,
- "reported_since_factset": 5,
+ "reported_since_factset": 0,
  "revenue": {
   "above": 227,
   "above_pct": 46.1,
@@ -11376,7 +11402,7 @@
   "miss": 186,
   "miss_pct": 37.8,
   "n": 492,
-  "status": "partial"
+  "status": "ok"
  },
  "scheduled": 1,
  "season": "Q3 2026",
