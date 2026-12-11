@@ -358,12 +358,25 @@ def refresh_factset(cfg: dict, today: date) -> dict:
     hist = {h["file_date"]: h for h in st.get("history", []) if h.get("season") == season}
     has_numbers = lambda p: p and any(p.get(k) is not None for k in
                                       ("eps_beat_pct", "eps_growth_pct", "rev_growth_pct"))
+    # Once the season has started, a later report with no scorecard for it means FactSet has moved on
+    # to the next season (its Key Metrics now cover the next quarter). Such reports are remembered so
+    # they are not downloaded again, but never stored: their few matches for this season (quarter-end
+    # growth, a next-quarter revenue estimate) would replace the final scorecard with blanks.
+    post_key = "post_season_" + season
+    post = set(st.get(post_key, []))
+    in_season_dates = [k for k, h in hist.items() if h.get("in_season")]
     st["last_check_utc"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
     try:
-        d, url, parsed, err = factset.latest(season, today, set(hist), int(fcfg.get("lookback_days", 21)))
+        d, url, parsed, err = factset.latest(season, today, set(hist) | post, int(fcfg.get("lookback_days", 21)))
     except Exception as e:  # network trouble of any kind
         d, url, parsed, err = None, None, None, f"{e.__class__.__name__}: {e}"
-    if parsed is not None and has_numbers(parsed):
+    if (parsed is not None and not parsed.get("in_season") and in_season_dates
+            and parsed["file_date"] > max(in_season_dates)):
+        post.add(parsed["file_date"])
+        st["status"], st["stale_reason"] = "ok", None
+        log(f"factset: report {parsed['file_date']} has no {season} scorecard (season over); keeping "
+            f"{max(in_season_dates)}")
+    elif parsed is not None and has_numbers(parsed):
         hist[parsed["file_date"]] = parsed
         st["status"], st["stale_reason"] = "ok", None
         log(f"factset: parsed report {parsed['file_date']}")
@@ -406,8 +419,11 @@ def refresh_factset(cfg: dict, today: date) -> dict:
             hist[p["file_date"]] = p
             log(f"factset: backfilled {dd}")
         st["backfilled_" + season] = True
+    if post:
+        st[post_key] = sorted(post)
     st["history"] = [hist[k] for k in sorted(hist)]
-    st["latest"] = st["history"][-1] if st["history"] else None
+    scored = [h for h in st["history"] if h.get("in_season")]
+    st["latest"] = (scored or st["history"] or [None])[-1]
     write_json(path, st)
     return st
 
