@@ -1,5 +1,5 @@
 {
- "note": "Tickers whose rows every cached day in nasdaq_days.json includes.",
+ "note": "Tickers whose rows every cached day in nasdaq_days.json includes; pending: tickers added to the index whose earlier days are being refetched.",
  "symbols": [
   "A",
   "AAPL",
