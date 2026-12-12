@@ -11349,8 +11349,8 @@
   "stale_reason": null,
   "status": "ok"
  },
- "generated_at_pt": "Dec 11, 2026 4:31 PM PT",
- "generated_at_utc": "2026-12-12T00:31:27+00:00",
+ "generated_at_pt": "Dec 11, 2026 11:16 PM PT",
+ "generated_at_utc": "2026-12-12T07:16:14+00:00",
  "growth": {
   "available": true,
   "coverage": 495,
@@ -11359,7 +11359,7 @@
   "reporters_pct": 40.4,
   "value_pct": 40.4
  },
- "last_success_pt": "Dec 11, 2026 4:31 PM PT",
+ "last_success_pt": "Dec 11, 2026 11:16 PM PT",
  "reported": 499,
  "reported_since_factset": 5,
  "revenue": {
@@ -13360,6 +13360,7 @@
     82.8,
     82.9,
     82.7,
+    82.7,
     82.7
    ],
    "beats": [
@@ -13453,6 +13454,7 @@
     407,
     407,
     410,
+    411,
     411,
     411,
     411
@@ -13647,6 +13649,7 @@
     45.6,
     45.7,
     45.7,
+    45.7,
     45.7
    ],
    "growth_n": 493,
@@ -13743,12 +13746,13 @@
     40.0,
     40.1,
     40.1,
+    40.1,
     40.1
    ],
    "growth_universe": 498,
    "kickoff_day": 33,
    "label": "Q3 2026",
-   "last": "2026-12-11",
+   "last": "2026-12-12",
    "reported": [
     2,
     2,
@@ -13841,6 +13845,7 @@
     492,
     495,
     496,
+    497,
     497,
     497
    ],
@@ -13935,6 +13940,7 @@
     39.1,
     39.1,
     39.1,
+    40.1,
     40.1,
     40.1,
     40.1
@@ -14173,6 +14179,7 @@
      "pp": -0.0,
      "t": "CIEN"
     },
+    null,
     null
    ]
   }
