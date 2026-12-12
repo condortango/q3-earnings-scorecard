@@ -11349,8 +11349,8 @@
   "stale_reason": null,
   "status": "ok"
  },
- "generated_at_pt": "Dec 11, 2026 11:16 PM PT",
- "generated_at_utc": "2026-12-12T07:16:14+00:00",
+ "generated_at_pt": "Dec 12, 2026 7:38 AM PT",
+ "generated_at_utc": "2026-12-12T15:38:38+00:00",
  "growth": {
   "available": true,
   "coverage": 495,
@@ -11359,7 +11359,7 @@
   "reporters_pct": 40.4,
   "value_pct": 40.4
  },
- "last_success_pt": "Dec 11, 2026 11:16 PM PT",
+ "last_success_pt": "Dec 12, 2026 7:38 AM PT",
  "reported": 499,
  "reported_since_factset": 5,
  "revenue": {
