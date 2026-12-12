@@ -23,7 +23,7 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 45  # an index change refetches up to 100 calendar days per run (about 15 min)
     steps:
       - uses: actions/checkout@v7
         with:

@@ -92,6 +92,13 @@ def money(v) -> float | None:
     return -x if neg else x
 
 
+def days(start: date, end: date):
+    d = start
+    while d <= end:
+        yield d
+        d += timedelta(days=1)
+
+
 def weekdays(start: date, end: date):
     d = start
     while d <= end:
@@ -170,11 +177,23 @@ class Nasdaq:
 
 
 def refresh_calendar(cfg: dict, sp_syms: set[str], today: date) -> dict:
-    """Update data/nasdaq_days.json (S&P 500 rows only, keyed by date). Returns stats."""
+    """Update data/nasdaq_days.json (S&P 500 rows only, keyed by date). Returns stats.
+
+    Every calendar day is fetched, weekends included: Berkshire Hathaway reports on a Saturday.
+    Cached days only hold rows for the tickers that were members when the day was fetched, so a
+    company added to the index later (often after it has already reported) would have no rows.
+    data/nasdaq_members.json lists the tickers every cached day covers. When the index gains a
+    ticker, every window day is fetched again; that refetch is spread over runs (at most
+    `refetch_days_per_run` days each, progress saved as it goes) so one run stays short."""
     cache_path = DATA / "nasdaq_days.json"
+    members_path = DATA / "nasdaq_members.json"
     cache = load_json(cache_path, {})
+    mem = load_json(members_path, {})
+    covered = set(mem.get("symbols", []))
+    added = sorted(sp_syms - covered)
+    pend = mem.get("pending") or {}
+    done = set(pend.get("days_done", [])) if pend.get("symbols") == added else set()
     nq = Nasdaq()
-    plan = []
     windows = [
         (date.fromisoformat(cfg["window_start"]), date.fromisoformat(cfg["window_end"])),
         (date.fromisoformat(cfg["yearago_window_start"]), date.fromisoformat(cfg["yearago_window_end"])),
@@ -185,12 +204,24 @@ def refresh_calendar(cfg: dict, sp_syms: set[str], today: date) -> dict:
         if s.get("yearago_window_start"):  # year-ago actuals for the growth overlay
             windows.append((date.fromisoformat(s["yearago_window_start"]), date.fromisoformat(s["yearago_window_end"])))
     recent = today - timedelta(days=int(cfg.get("refetch_days_back", 10)))
-    for start, end in windows:
-        for d in weekdays(start, end):
-            k = d.isoformat()
-            if k not in cache or d >= recent:
-                plan.append(d)
+    all_days = sorted({d for start, end in windows for d in days(start, end)})
+    plan = [d for d in all_days if d.isoformat() not in cache or d >= recent]
+    redo = [d for d in all_days if added and d not in plan and d.isoformat() not in done]
+    if added:
+        log(f"nasdaq: {len(added)} tickers not covered by the cached days ({' '.join(added[:12])}"
+            f"{' ...' if len(added) > 12 else ''}); {len(redo)} days left to refetch")
+    plan += redo[:int(cfg.get("refetch_days_per_run", 100))]
     log(f"nasdaq: {len(plan)} calendar days to fetch")
+
+    def save():
+        write_json(cache_path, cache)
+        out = {"note": "Tickers whose rows every cached day in nasdaq_days.json includes; "
+                       "pending: tickers added to the index whose earlier days are being refetched.",
+               "symbols": sorted(covered & sp_syms)}
+        if added:
+            out["pending"] = {"symbols": added, "days_done": sorted(done)}
+        write_json(members_path, out)
+
     fetched = 0
     for d in plan:
         if nq.consecutive_fail >= 6:
@@ -208,9 +239,15 @@ def refresh_calendar(cfg: dict, sp_syms: set[str], today: date) -> dict:
                 keep.append(r)
         cache[d.isoformat()] = {"fetched_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
                                 "rows": keep}
+        done.add(d.isoformat())
         fetched += 1
+        if fetched % 25 == 0:
+            save()
         time.sleep(0.35)
-    write_json(cache_path, cache)
+    if added and all(d.isoformat() in done for d in all_days):
+        covered, added = covered | set(added), []
+        log("nasdaq: refetch complete; every cached day covers the current index")
+    save()
     return {"planned": len(plan), "fetched": fetched, "failed": nq.fail, "cache": cache}
 
 
