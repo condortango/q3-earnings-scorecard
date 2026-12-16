@@ -3829,11 +3829,11 @@
  },
  "NDSN|2026-12-15": {
   "date": "2026-12-15",
-  "epsActual": null,
+  "epsActual": 3.52,
   "epsEstimate": 3.5324,
   "hour": "amc",
   "quarter": 4,
-  "revenueActual": null,
+  "revenueActual": 848120000,
   "revenueEstimate": 845719230,
   "symbol": "NDSN",
   "year": 2026

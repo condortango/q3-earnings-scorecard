@@ -6445,7 +6445,11 @@
    "date": "2026-12-15",
    "eps_actual": null,
    "eps_est": 3.46,
-   "eps_pending": null,
+   "eps_pending": {
+    "date": "2026-12-15",
+    "eps": 3.03,
+    "reason": "equals year-ago EPS; not confirmed by Finnhub"
+   },
    "eps_surprise_pct": null,
    "eps_yearago": 3.03,
    "eps_yearago_src": "nasdaq_last_year_eps",
@@ -11349,8 +11353,8 @@
   "stale_reason": null,
   "status": "ok"
  },
- "generated_at_pt": "Dec 15, 2026 12:22 PM PT",
- "generated_at_utc": "2026-12-15T20:22:51+00:00",
+ "generated_at_pt": "Dec 15, 2026 11:12 PM PT",
+ "generated_at_utc": "2026-12-16T07:12:40+00:00",
  "growth": {
   "available": true,
   "coverage": 495,
@@ -11359,7 +11363,7 @@
   "reporters_pct": 40.4,
   "value_pct": 40.4
  },
- "last_success_pt": "Dec 15, 2026 12:22 PM PT",
+ "last_success_pt": "Dec 15, 2026 11:12 PM PT",
  "reported": 499,
  "reported_since_factset": 5,
  "revenue": {
