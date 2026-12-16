@@ -2516,7 +2516,7 @@
    "rev_est": 4655295004.0,
    "rev_surprise_pct": -0.84,
    "sector": "Consumer Discretionary",
-   "shares": 435976331,
+   "shares": 436002349,
    "ticker": "DASH",
    "time": "not-supplied"
   },
@@ -3236,7 +3236,7 @@
    "rev_est": 1846617410.0,
    "rev_surprise_pct": -4.13,
    "sector": "Energy",
-   "shares": 625549000,
+   "shares": 625549428,
    "ticker": "EQT",
    "time": "not-supplied"
   },
@@ -4496,7 +4496,7 @@
    "rev_est": 14641233901.0,
    "rev_surprise_pct": -0.64,
    "sector": "Information Technology",
-   "shares": 1327464779,
+   "shares": 1313576841,
    "ticker": "HPE",
    "time": "not-supplied"
   },
@@ -6443,26 +6443,22 @@
   {
    "cik": "72331",
    "date": "2026-12-15",
-   "eps_actual": null,
+   "eps_actual": 3.52,
    "eps_est": 3.46,
-   "eps_pending": {
-    "date": "2026-12-15",
-    "eps": 3.03,
-    "reason": "equals year-ago EPS; not confirmed by Finnhub"
-   },
-   "eps_surprise_pct": null,
+   "eps_pending": null,
+   "eps_surprise_pct": 1.73,
    "eps_yearago": 3.03,
    "eps_yearago_src": "nasdaq_last_year_eps",
    "fiscal_quarter": "Oct/2026",
    "n_ests": 4,
    "name": "Nordson Corporation",
-   "rev_actual": null,
-   "rev_est": null,
-   "rev_surprise_pct": null,
+   "rev_actual": 848120000.0,
+   "rev_est": 845719230.0,
+   "rev_surprise_pct": 0.28,
    "sector": "Industrials",
    "shares": 55699366,
    "ticker": "NDSN",
-   "time": "after-hours"
+   "time": "not-supplied"
   },
   {
    "cik": "753308",
@@ -8080,7 +8076,7 @@
    "rev_est": 16716871942.0,
    "rev_surprise_pct": 19.32,
    "sector": "Information Technology",
-   "shares": 659227367,
+   "shares": 661468151,
    "ticker": "SMCI",
    "time": "not-supplied"
   },
@@ -10017,18 +10013,18 @@
   "window_start": "2026-09-01"
  },
  "eps": {
-  "above": 411,
+  "above": 412,
   "above_pct": 82.7,
   "agg_method": "sum of per-share EPS (shares missing)",
-  "agg_surprise_pct": 6.98,
-  "beat": 391,
+  "agg_surprise_pct": 6.97,
+  "beat": 392,
   "beat_pct": 78.7,
-  "median_surprise_pct": 5.11,
+  "median_surprise_pct": 5.06,
   "meet": 46,
-  "meet_pct": 9.3,
+  "meet_pct": 9.2,
   "miss": 60,
-  "miss_pct": 12.1,
-  "n": 497
+  "miss_pct": 12.0,
+  "n": 498
  },
  "factset": {
   "benchmarks": {
@@ -11353,36 +11349,36 @@
   "stale_reason": null,
   "status": "ok"
  },
- "generated_at_pt": "Dec 15, 2026 11:12 PM PT",
- "generated_at_utc": "2026-12-16T07:12:40+00:00",
+ "generated_at_pt": "Dec 16, 2026 4:29 AM PT",
+ "generated_at_utc": "2026-12-16T12:29:15+00:00",
  "growth": {
   "available": true,
   "coverage": 495,
   "min_coverage": 350,
-  "reporters_n": 494,
+  "reporters_n": 495,
   "reporters_pct": 40.4,
   "value_pct": 40.4
  },
- "last_success_pt": "Dec 15, 2026 11:12 PM PT",
- "reported": 499,
- "reported_since_factset": 5,
+ "last_success_pt": "Dec 16, 2026 4:29 AM PT",
+ "reported": 500,
+ "reported_since_factset": 6,
  "revenue": {
-  "above": 227,
-  "above_pct": 46.0,
+  "above": 228,
+  "above_pct": 46.1,
   "agg_method": "sum of values",
   "agg_surprise_pct": 0.64,
   "available": true,
   "beat": 152,
-  "beat_pct": 30.8,
+  "beat_pct": 30.7,
   "median_surprise_pct": -0.25,
-  "meet": 156,
-  "meet_pct": 31.6,
+  "meet": 157,
+  "meet_pct": 31.7,
   "miss": 186,
-  "miss_pct": 37.7,
-  "n": 494,
+  "miss_pct": 37.6,
+  "n": 495,
   "status": "ok"
  },
- "scheduled": 1,
+ "scheduled": 0,
  "season": "Q3 2026",
  "season_curves": [
   {
@@ -13363,6 +13359,11 @@
     82.7,
     82.8,
     82.9,
+    82.7,
+    82.7,
+    82.7,
+    82.7,
+    82.7,
     82.7
    ],
    "beats": [
@@ -13457,7 +13458,12 @@
     407,
     410,
     411,
-    411
+    411,
+    411,
+    411,
+    411,
+    411,
+    412
    ],
    "day0": "2026-09-10",
    "expected_growth_ex_pct": 35.8,
@@ -13648,6 +13654,11 @@
     45.6,
     45.6,
     45.7,
+    45.7,
+    45.7,
+    45.7,
+    45.7,
+    45.7,
     45.7
    ],
    "growth_n": 493,
@@ -13743,12 +13754,17 @@
     40.0,
     40.0,
     40.1,
+    40.1,
+    40.1,
+    40.1,
+    40.1,
+    40.1,
     40.1
    ],
    "growth_universe": 498,
    "kickoff_day": 33,
    "label": "Q3 2026",
-   "last": "2026-12-10",
+   "last": "2026-12-15",
    "reported": [
     2,
     2,
@@ -13841,7 +13857,12 @@
     492,
     495,
     496,
-    497
+    497,
+    497,
+    497,
+    497,
+    497,
+    498
    ],
    "reporters_growth_pct": [
     27.9,
@@ -13934,6 +13955,11 @@
     39.1,
     39.1,
     39.1,
+    40.1,
+    40.1,
+    40.1,
+    40.1,
+    40.1,
     40.1,
     40.1
    ],
@@ -14170,6 +14196,14 @@
     {
      "pp": -0.0,
      "t": "CIEN"
+    },
+    null,
+    null,
+    null,
+    null,
+    {
+     "pp": 0.0,
+     "t": "NDSN"
     }
    ]
   }
@@ -14261,16 +14295,16 @@
   },
   {
    "companies": 83,
-   "eps_above_pct": 82.9,
+   "eps_above_pct": 83.1,
    "eps_agg_surprise_pct": 3.6,
-   "eps_beat_pct": 78.0,
-   "eps_miss_pct": 15.9,
-   "eps_n": 82,
-   "reported": 82,
-   "rev_above_pct": 47.6,
+   "eps_beat_pct": 78.3,
+   "eps_miss_pct": 15.7,
+   "eps_n": 83,
+   "reported": 83,
+   "rev_above_pct": 48.2,
    "rev_agg_surprise_pct": 0.63,
-   "rev_beat_pct": 32.9,
-   "rev_n": 82,
+   "rev_beat_pct": 32.5,
+   "rev_n": 83,
    "sector": "Industrials"
   },
   {
