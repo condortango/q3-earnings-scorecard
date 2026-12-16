@@ -35961,21 +35961,21 @@
   "rows": []
  },
  "2026-12-06": {
-  "fetched_at": "2026-12-16T12:29:21+00:00",
+  "fetched_at": "2026-12-16T22:23:50+00:00",
   "rows": []
  },
  "2026-12-07": {
-  "fetched_at": "2026-12-16T12:29:25+00:00",
+  "fetched_at": "2026-12-16T22:23:53+00:00",
   "rows": []
  },
  "2026-12-08": {
-  "fetched_at": "2026-12-16T12:29:26+00:00",
+  "fetched_at": "2026-12-16T22:23:56+00:00",
   "rows": [
    {
     "eps": "$3.38",
     "epsForecast": "$3.09",
     "fiscalQuarterEnding": "Oct/2026",
-    "marketCap": "$86,916,801,000",
+    "marketCap": "$85,703,737,000",
     "name": "Synopsys, Inc.",
     "noOfEsts": "6",
     "surprise": "9.39",
@@ -35986,7 +35986,7 @@
     "eps": "$37.51",
     "epsForecast": "$36.06",
     "fiscalQuarterEnding": "Nov/2026",
-    "marketCap": "$50,420,511,000",
+    "marketCap": "$47,545,582,000",
     "name": "AutoZone, Inc.",
     "noOfEsts": "10",
     "surprise": "4.02",
@@ -35997,7 +35997,7 @@
     "eps": "$5.95",
     "epsForecast": "$5.78",
     "fiscalQuarterEnding": "Oct/2026",
-    "marketCap": "$27,939,766,300",
+    "marketCap": "$28,220,123,100",
     "name": "Caseys General Stores, Inc.",
     "noOfEsts": "8",
     "surprise": "2.94",
@@ -36008,7 +36008,7 @@
     "eps": "$1.18",
     "epsForecast": "$0.99",
     "fiscalQuarterEnding": "Oct/2026",
-    "marketCap": "$9,620,174,800",
+    "marketCap": "$9,299,434,500",
     "name": "lululemon athletica inc.",
     "noOfEsts": "10",
     "surprise": "19.19",
@@ -36018,13 +36018,13 @@
   ]
  },
  "2026-12-09": {
-  "fetched_at": "2026-12-16T12:29:28+00:00",
+  "fetched_at": "2026-12-16T22:23:59+00:00",
   "rows": [
    {
     "eps": "$3.60",
     "epsForecast": "$3.45",
     "fiscalQuarterEnding": "Oct/2026",
-    "marketCap": "$1,661,796,090,000",
+    "marketCap": "$1,670,531,780,000",
     "name": "Broadcom Inc.",
     "noOfEsts": "11",
     "surprise": "4.35",
@@ -36035,7 +36035,7 @@
     "eps": "$5.14",
     "epsForecast": "$5.11",
     "fiscalQuarterEnding": "Nov/2026",
-    "marketCap": "$79,758,754,000",
+    "marketCap": "$77,108,306,000",
     "name": "Adobe Inc.",
     "noOfEsts": "12",
     "surprise": "0.59",
@@ -36045,13 +36045,13 @@
   ]
  },
  "2026-12-10": {
-  "fetched_at": "2026-12-16T12:29:32+00:00",
+  "fetched_at": "2026-12-16T22:24:02+00:00",
   "rows": [
    {
     "eps": "$4.93",
     "epsForecast": "$4.92",
     "fiscalQuarterEnding": "Nov/2026",
-    "marketCap": "$460,037,784,000",
+    "marketCap": "$449,053,426,000",
     "name": "Costco Wholesale Corporation",
     "noOfEsts": "11",
     "surprise": "0.2",
@@ -36062,7 +36062,7 @@
     "eps": "$1.60",
     "epsForecast": "$1.77",
     "fiscalQuarterEnding": "Oct/2026",
-    "marketCap": "$35,432,108,000",
+    "marketCap": "$34,841,006,000",
     "name": "Ciena Corporation",
     "noOfEsts": "8",
     "surprise": "-9.6",
@@ -36072,25 +36072,25 @@
   ]
  },
  "2026-12-11": {
-  "fetched_at": "2026-12-16T12:29:34+00:00",
+  "fetched_at": "2026-12-16T22:24:05+00:00",
   "rows": []
  },
  "2026-12-12": {
-  "fetched_at": "2026-12-16T12:29:38+00:00",
+  "fetched_at": "2026-12-16T22:24:06+00:00",
   "rows": []
  },
  "2026-12-13": {
-  "fetched_at": "2026-12-16T12:29:39+00:00",
+  "fetched_at": "2026-12-16T22:24:09+00:00",
   "rows": []
  },
  "2026-12-14": {
-  "fetched_at": "2026-12-16T12:29:42+00:00",
+  "fetched_at": "2026-12-16T22:24:11+00:00",
   "rows": [
    {
     "eps": "$1.68",
     "epsForecast": "$1.56",
     "fiscalQuarterEnding": "Nov/2026",
-    "marketCap": "$298,140,369,000",
+    "marketCap": "$327,531,069,000",
     "name": "Oracle Corporation",
     "noOfEsts": "10",
     "surprise": "7.69",
@@ -36100,13 +36100,13 @@
   ]
  },
  "2026-12-15": {
-  "fetched_at": "2026-12-16T12:29:45+00:00",
+  "fetched_at": "2026-12-16T22:24:14+00:00",
   "rows": [
    {
     "eps": "$3.52",
     "epsForecast": "$3.46",
     "fiscalQuarterEnding": "Oct/2026",
-    "marketCap": "$18,075,557,900",
+    "marketCap": "$17,773,111,300",
     "name": "Nordson Corporation",
     "noOfEsts": "4",
     "surprise": "1.73",
