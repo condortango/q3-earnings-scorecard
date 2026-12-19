@@ -11349,7 +11349,7 @@
   "stale_reason": null,
   "status": "ok"
  },
- "generated_at_pt": "Dec 18, 2026 11:18 AM PT",
+ "generated_at_pt": "Dec 18, 2026 10:21 PM PT",
  "generated_at_utc": "2026-12-17T07:20:54+00:00",
  "growth": {
   "available": true,
@@ -11359,7 +11359,7 @@
   "reporters_pct": 40.4,
   "value_pct": 40.4
  },
- "last_attempt_utc": "2026-12-18T19:18:38+00:00",
+ "last_attempt_utc": "2026-12-19T06:21:09+00:00",
  "last_success_pt": "Dec 16, 2026 11:20 PM PT",
  "reported": 500,
  "reported_since_factset": 6,
@@ -14372,7 +14372,7 @@
   "revenue": "Finnhub earnings calendar",
   "shares": "Nasdaq stock screener (market cap / last sale)"
  },
- "stale_reason": "Nasdaq calendar fetch failed on the last run (0 of 8 days fetched).",
+ "stale_reason": "Nasdaq calendar fetch failed on the last run (0 of 7 days fetched).",
  "status": "stale",
  "top_beats": [
   {
