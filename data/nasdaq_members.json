@@ -1,5 +1,12 @@
 {
  "note": "Tickers whose rows every cached day in nasdaq_days.json includes; pending: tickers added to the index whose earlier days are being refetched.",
+ "pending": {
+  "days_done": [],
+  "symbols": [
+   "LNG",
+   "ROIV"
+  ]
+ },
  "symbols": [
   "A",
   "AAPL",
@@ -41,7 +48,6 @@
   "APO",
   "APP",
   "APTV",
-  "ARE",
   "ARES",
   "ATO",
   "AVGO",
@@ -309,7 +315,6 @@
   "MMM",
   "MNST",
   "MO",
-  "MOS",
   "MPC",
   "MPWR",
   "MRK",
